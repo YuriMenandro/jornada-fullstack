@@ -1,0 +1,8 @@
+text
+.git
+.github
+node_modules
+dist
+evidencias
+.env
+.env.*
